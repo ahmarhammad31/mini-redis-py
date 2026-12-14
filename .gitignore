@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Packaging
+*.egg-info/
+
+# Database snapshots (Phase 6)
+*.rdb
+dump.*
+
+# Private notes for Claude
+CLAUDE.md
