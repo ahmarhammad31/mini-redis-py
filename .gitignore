@@ -14,9 +14,13 @@ __pycache__/
 # Packaging
 *.egg-info/
 
-# Database snapshots (Phase 6)
+# Database snapshots
 *.rdb
+*.mrdb*
 dump.*
 
 # Private notes for Claude
 CLAUDE.md
+
+# Unpublished CV and LinkedIn drafts
+drafts/
